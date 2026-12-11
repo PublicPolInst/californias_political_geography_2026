@@ -1,0 +1,47 @@
+﻿place_name,place_id
+Butte,3
+El Dorado,4
+Humboldt,5
+Imperial,6
+Kern,7
+Marin,13
+Merced,14
+Placer,17
+Sacramento,20
+San Francisco,26
+San Joaquin,27
+San Luis Obispo,28
+San Mateo,29
+Santa Barbara,30
+Santa Clara,31
+Santa Cruz,32
+Shasta,33
+Solano,34
+Stanislaus,35
+Ventura,36
+Yolo,37
+Fresno/Madera,38
+Kings/Tulare,39
+Monterey/San Benito,40
+Napa/Sonoma,41
+Near East Bay,1
+Far East Bay,2
+LA: Central,8
+LA: Coast,9
+LA: Long Beach,10
+LA: East,11
+LA: SF Valley,12
+Orange: North,15
+Orange: South,16
+Riverside: East,18
+Riverside: West,19
+San Bernardino: East,21
+San Bernardino: West,22
+San Diego: Central,23
+San Diego: North,24
+San Diego: La Jolla,25
+Far North,42
+Far East,46
+Lake/Mendocino,43
+North Central,44
+Tahoe Foothills,45

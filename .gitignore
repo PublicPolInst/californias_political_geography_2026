@@ -1,0 +1,28 @@
+# The PPIC Statewide Survey respondent-level data cannot be released publicly.
+# Nothing placed in data/restricted/ is ever committed, apart from the note
+# that explains what belongs there.
+data/restricted/*
+!data/restricted/README.txt
+
+# Fitted models store the survey data they were estimated on, so they (and the
+# logs written while fitting them) are never committed either.
+output/models/*
+!output/models/README.txt
+
+# IPUMS does not allow its data to be redistributed without permission. The
+# extract, and the person-level file that 01_cell_weights.R builds from it, are
+# never committed.
+data/public/ipums/*
+!data/public/ipums/README.md
+data/derived/census_weights_ca.csv
+
+# Survey data and fitted models, wherever they are
+*.sav
+*.rds
+*.RData
+*.rda
+
+# System and R session files
+.DS_Store
+.Rhistory
+.Rproj.user/

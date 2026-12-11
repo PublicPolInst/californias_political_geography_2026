@@ -1,0 +1,20 @@
+Parameter	Estimate	95% CI	ESS	Rhat
+Intercept	0.44	[-0.16,  1.11]	1044	1.00
+INDIVIDUAL-LEVEL PARAMETERS				
+Female	0.35	[ 0.24,  0.46]	1087	1.00
+Non-Hispanic white	-0.34	[-0.46, -0.21]	972	1.00
+Homeowner	-0.25	[-0.38, -0.12]	973	1.00
+Age 35-44	0.40	[ 0.01,  0.82]	1061	1.00
+Age 45 and older	-0.05	[-0.35,  0.24]	1001	1.00
+Some college	0.21	[-0.19,  0.60]	1075	1.00
+College graduate	0.81	[ 0.39,  1.22]	1050	1.01
+Some college X Age 35-44	-0.86	[-1.41, -0.29]	1108	1.00
+Some college X Age 45 and older	-0.34	[-0.77,  0.10]	1040	1.00
+College graduate X Age 35-44	-0.89	[-1.45, -0.38]	971	1.00
+College graduate X Age 45 and older	-0.66	[-1.10, -0.21]	1028	1.01
+Citizen	-0.04	[-0.30,  0.20]	1068	1.00
+HIERARCHICAL PARAMETERS				
+Democratic share of presidential vote (Fall 2024)	1.30	[ 0.38,  2.18]	1001	1.00
+Region standard deviation	0.11	[ 0.00,  0.35]	1029	1.00
+Place standard deviation	0.24	[ 0.14,  0.36]	1002	1.00
+Total N	6475			

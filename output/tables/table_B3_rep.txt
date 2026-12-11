@@ -1,0 +1,19 @@
+Parameter	Estimate	95% CI	ESS	Rhat
+Intercept	-3.05	[-3.55, -2.55]	860	1.00
+INDIVIDUAL-LEVEL PARAMETERS				
+Female	-0.20	[-0.25, -0.14]	820	1.00
+Non-Hispanic white	0.75	[ 0.70,  0.81]	985	1.00
+Homeowner	0.51	[ 0.45,  0.58]	930	1.00
+Age 35-44	0.28	[ 0.06,  0.50]	962	1.00
+Age 45 and older	0.59	[ 0.41,  0.76]	1013	1.00
+Some college	-0.02	[-0.24,  0.20]	1045	1.00
+College graduate	-0.50	[-0.70, -0.28]	970	1.00
+Some college X Age 35-44	0.08	[-0.24,  0.38]	926	1.00
+Some college X Age 45 and older	0.02	[-0.20,  0.26]	992	1.00
+College graduate X Age 35-44	0.16	[-0.13,  0.44]	939	1.00
+College graduate X Age 45 and older	0.26	[ 0.03,  0.48]	914	1.00
+HIERARCHICAL PARAMETERS				
+Official Republican registration as a share of registered	3.08	[ 1.36,  4.79]	882	1.01
+Region standard deviation	0.24	[ 0.05,  0.54]	1032	1.00
+Place standard deviation	0.32	[ 0.24,  0.42]	918	1.00
+Total N	33949			

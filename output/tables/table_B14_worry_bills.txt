@@ -1,0 +1,20 @@
+Parameter	Estimate	95% CI	ESS	Rhat
+Intercept	0.53	[ 0.20,  0.88]	1050	1.00
+INDIVIDUAL-LEVEL PARAMETERS				
+Female	0.36	[ 0.25,  0.46]	1071	1.00
+Non-Hispanic white	-0.25	[-0.36, -0.14]	966	1.00
+Homeowner	-0.89	[-0.99, -0.78]	970	1.00
+Age 35-44	-0.04	[-0.30,  0.23]	1264	1.00
+Age 45 and older	-0.56	[-0.75, -0.35]	1084	1.00
+Some college	-0.20	[-0.44,  0.07]	936	1.00
+College graduate	-0.75	[-1.02, -0.48]	916	1.00
+Some college X Age 35-44	0.30	[-0.09,  0.68]	1031	1.00
+Some college X Age 45 and older	0.14	[-0.16,  0.42]	959	1.00
+College graduate X Age 35-44	-0.06	[-0.46,  0.34]	975	1.00
+College graduate X Age 45 and older	0.20	[-0.11,  0.51]	983	1.00
+Citizen	0.20	[ 0.03,  0.37]	935	1.00
+HIERARCHICAL PARAMETERS				
+Median home value in area	-0.11	[-0.15, -0.08]	966	1.00
+Region standard deviation	0.06	[ 0.00,  0.20]	1011	1.00
+Place standard deviation	0.11	[ 0.03,  0.21]	1131	1.00
+Total N	9103			
