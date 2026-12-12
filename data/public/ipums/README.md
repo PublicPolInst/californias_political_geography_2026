@@ -36,7 +36,7 @@ Variables to select:
 | `EDUC` | Educational attainment | Person | Some college; college graduate |
 | `POVERTY` | Poverty status | Person | Family income relative to the poverty level |
 
-IPUMS adds these variables to every extract automatically: `YEAR`, `SAMPLE`, `SERIAL`, `CBSERIAL`, `HHWT`, `CLUSTER`, `STRATA`, `GQ`, `PERNUM`, and `PERWT`. The scripts use three of them: `YEAR`, `PERWT` (the person weight), and `HHWT` (the household weight). IPUMS also adds the detailed versions of some variables (for example `RACED` and `EDUCD`); the scripts do not use them. Extra variables in the extract do no harm.
+IPUMS preselects a set of technical variables for every extract: `YEAR`, `SAMPLE`, `SERIAL`, `CBSERIAL`, `HHWT`, `CLUSTER`, `STRATA`, `GQ`, `PERNUM`, and `PERWT`. Leave them in the data cart, because the scripts use three of them: `YEAR`, `PERWT` (the person weight), and `HHWT` (the household weight). IPUMS also adds the detailed versions of some variables (for example `RACED` and `EDUCD`); the scripts do not use them. Extra variables in the extract do no harm.
 
 ## Steps
 
